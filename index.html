@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yuchen Zhang · Xidian University</title>
+  <meta name="description" content="Yuchen Zhang, master’s student in Computer Technology at Xidian University. Research on Rust verification, automated proof synthesis and operating system compatibility.">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="author" href="https://orcid.org/0009-0008-9480-7863">
+  <link rel="preload" href="assets/fonts/jersey.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/dm.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script>try{if(localStorage.theme==='night')document.documentElement.dataset.theme='night'}catch{}</script>
+  <script src="papers.js" defer></script>
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="wrap bar">
+      <a href="#about" class="brand"><img alt="" src="assets/husky/face.webp" width="40" height="38">yccc</a>
+      <nav id="nav" aria-label="Main">
+        <a href="#about" aria-current="location">About</a>
+        <a href="#news">News</a>
+        <a href="#publications">Publications</a>
+        <a href="#experience">Experience</a>
+      </nav>
+      <button id="theme" aria-label="Night mode" aria-pressed="false" title="Toggle night mode">
+        <svg viewBox="0 0 20 20" class="moon" aria-hidden="true"><path fill="#334158" d="M7 1h5v2H9v3H8v4h2v2h2v1h4v-2h2v5h-2v2h-3v1H7v-1H4v-2H2v-3H1V7h1V5h2V3h3z"/><path fill="#ffcf58" d="M6 5h1v2H6v4h2v2h2v1h2v1h3v1h-3v1H7v-1H5v-2H4v-2H3V8h1V6h2z"/><path fill="#f6ad2b" d="M15 2h2v2h2v2h-2v2h-2V6h-2V4h2z"/></svg>
+        <svg viewBox="0 0 20 20" class="sun" aria-hidden="true"><path fill="#ffcf58" d="M7 5h6v2h2v6h-2v2H7v-2H5V7h2zM9 0h2v3H9zm0 17h2v3H9zM0 9h3v2H0zm17 0h3v2h-3zM2 2h2v2H2zm14 0h2v2h-2zM2 16h2v2H2zm14 0h2v2h-2z"/></svg>
+      </button>
+      <button id="menu" aria-label="Navigation menu" aria-expanded="false" aria-controls="nav"><span></span></button>
+    </div>
+  </header>
+  <main>
+    <section id="about" aria-label="About me">
+      <div class="sky" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="wrap intro">
+        <div class="bio">
+          <h1>Yuchen Zhang</h1>
+          <p>I’m a master’s student in Computer Technology at <a href="https://en.xidian.edu.cn/">Xidian University</a>, advised by <a href="https://wcventure.github.io/">Dr. Cheng Wen</a>. I earned a B.E. in Software Engineering from North University of China in 2026.</p>
+          <p>My research interests include LLM-assisted verification of Rust programs with <a href="https://verus-lang.github.io/verus/">Verus</a> and differential testing for operating system compatibility.</p>
+          <div class="contacts">
+            <a class="pixel" href="mailto:26181214257@stu.xidian.edu.cn" title="26181214257@stu.xidian.edu.cn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1 4h22v16H1z" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="m2 6 10 8L22 6" stroke="currentColor" stroke-width="2.3" fill="none"/></svg>Email</a>
+            <a class="pixel" href="https://scholar.google.com/scholar?q=author%3A%22Yuchen%20Zhang%22%20%22VerusSeek%22%20OR%20%22Execution-Grounded%20Specification%20Induction%22%20OR%20%22Enhancing%20LLM-Based%20Proof%20Synthesis%22" title="Search for my papers on Google Scholar"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M0 9 12 2l12 7-12 7zM5 13.5l7 4 7-4v5q-7 5-14 0zM21 11h2v8h-2z"/></svg>Google Scholar</a>
+            <a class="pixel" href="https://github.com/nuczyc"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .6a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.24c-3.34.73-4.04-1.42-4.04-1.42-.55-1.39-1.33-1.76-1.33-1.76-1.09-.74.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.31 3.5 1 .11-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.53.12-3.18 0 0 1.01-.32 3.3 1.23 1.92-.53 4.02-.53 5.94 0 2.29-1.55 3.29-1.23 3.29-1.23.66 1.65.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.62-5.48 5.92.43.38.81 1.11.81 2.24v3.3c0 .32.22.7.83.58A12 12 0 0 0 12 .6z"/></svg>GitHub</a>
+          </div>
+        </div>
+        <div class="portrait">
+          <div class="polaroid" role="group" aria-roledescription="carousel" aria-label="Portraits of Yuchen Zhang">
+            <button id="photo" aria-label="View full portrait">
+              <img src="assets/lake.webp" width="1536" height="2048" alt="Yuchen Zhang overlooking a lake in the mountains">
+              <img src="assets/castle.webp" width="1542" height="2048" alt="Yuchen Zhang wearing sunglasses beside a hillside castle" hidden>
+              <img src="assets/road.webp" width="1542" height="2048" alt="Yuchen Zhang on a sunny mountain road" hidden>
+            </button>
+            <div class="photo-tabs" role="group" aria-label="Portraits">
+              <button aria-pressed="true" aria-label="Photo 1, lakeside portrait" title="Lakeside portrait">1</button>
+              <button aria-pressed="false" aria-label="Photo 2, castle portrait" title="Castle portrait">2</button>
+              <button aria-pressed="false" aria-label="Photo 3, mountain road" title="Mountain road">3</button>
+              <button id="rotate-photos" type="button" aria-label="Pause slideshow" title="Pause slideshow">
+                <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path class="pause-symbol" d="M3 2h4v12H3zm6 0h4v12H9z"/><path class="play-symbol" d="M3 1h2v1h2v2h3v2h3v1h2v2h-2v1h-3v2H7v2H5v1H3z"/></svg>
+              </button>
+
+            </div>
+          </div>
+          <button class="dog" id="husky" type="button" aria-label="Change the husky’s pose" title="Change the husky’s pose">
+            <img src="assets/husky/sit.webp" alt="Sitting husky with silver ears and blue eyes">
+          </button>
+          <img class="love" src="assets/heart.svg" alt="">
+          <i class="spark s1"></i><i class="spark s2"></i>
+        </div>
+      </div>
+      <div class="land" aria-hidden="true"><img src="assets/run.svg" alt=""><span></span></div>
+    </section>
+    <div class="wrap content">
+      <section id="news">
+        <h2><img src="assets/mail.svg" alt="">News</h2>
+        <div class="updates">
+          <div>
+            <ul class="news-list">
+              <li><span class="date">Dec 2026</span><span><a href="#sysaudit">SysAudit</a> was accepted to the main track of <b>AAAI 2027</b>! <img src="assets/heart.svg" alt=""></span></li>
+              <li><span class="date">Oct 2026</span><span>We presented <a href="#verusseek">VerusSeek</a> at <b>ASE 2026</b> in Munich.</span></li>
+              <li><span class="date">Sep 2026</span><span>I started my master’s at <a href="https://en.xidian.edu.cn/">Xidian University</a>.</span></li>
+              <li><span class="date">Jul 2026</span><span>We presented our work on <a href="#tase">Rust proof synthesis</a> at <b>TASE 2026</b> in Shanghai.</span></li>
+
+            </ul>
+          </div>
+          <div class="pattern" aria-hidden="true">
+            <img class="art-heart" src="assets/heart.svg" alt=""><img class="art-face" src="assets/husky/face.webp" alt=""><img class="art-bone" src="assets/bone.svg" alt=""><img class="art-star" src="assets/star.svg" alt="">
+            <img class="art-chase" src="assets/husky/chase.webp" alt=""><img class="art-star" src="assets/star.svg" alt=""><img class="art-play" src="assets/husky/play.webp" alt=""><img class="art-heart" src="assets/heart.svg" alt="">
+            <img class="art-bone" src="assets/bone.svg" alt=""><img class="art-heart" src="assets/heart.svg" alt=""><img class="art-star" src="assets/star.svg" alt=""><img class="art-wave" src="assets/husky/wave.webp" alt="">
+          </div>
+        </div>
+      </section>
+      <section id="publications">
+        <h2><img src="assets/book.svg" alt="">Selected Publications</h2>
+        <div class="toolbar">
+          <div id="filters" role="group" aria-label="Filter publications">
+            <button aria-pressed="true" data-type="All">All</button>
+            <button aria-pressed="false" data-type="2027">2027</button>
+            <button aria-pressed="false" data-type="2026">2026</button>
+          </div>
+          <small>* Equal contribution</small>
+        </div>
+        <div id="papers"></div>
+        <noscript><a href="https://scholar.google.com/scholar?q=author%3A%22Yuchen%20Zhang%22%20%22VerusSeek%22%20OR%20%22Execution-Grounded%20Specification%20Induction%22%20OR%20%22Enhancing%20LLM-Based%20Proof%20Synthesis%22" title="Search for my papers on Google Scholar">View papers on Google Scholar</a></noscript>
+      </section>
+      <section id="experience">
+        <h2><img src="assets/cap.svg" alt="">Experience</h2>
+        <div class="timeline">
+          <div>
+            <h3>Education</h3>
+            <ol>
+              <li><span class="date">2026 – Present</span><b>Xidian University</b>Master’s student in Computer Technology<br>Advisor · <a href="https://wcventure.github.io/">Cheng Wen</a></li>
+              <li><span class="date">2022 – 2026</span><b>North University of China</b>B.E. in Software Engineering</li>
+            </ol>
+          </div>
+          <div>
+            <h3>Research Internships</h3>
+            <ol>
+              <li><span class="date"><time datetime="2025-12">Dec 2025</time> – <time datetime="2026-08">Aug 2026</time></span><b>Ant Group</b>Research Intern in Formal Methods and Fuzzing</li>
+            </ol>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer><div class="wrap"><img src="assets/husky/face.webp" alt=""><span>© 2026 Yuchen Zhang</span> <a href="#about">Back to top</a></div></footer>
+  <div id="compare" hidden aria-label="Compare portraits" role="region">
+    <div class="compare-title"><img src="assets/husky/face.webp" alt=""><h2>Yuchen Zhang</h2></div>
+    <div class="comparisons">
+      <a href="#photo-1"><span class="choice"><b>01</b> Lakeside portrait</span><span class="scene"></span></a>
+      <a href="#photo-2"><span class="choice"><b>02</b> Castle portrait</span><span class="scene"></span></a>
+      <a href="#photo-3"><span class="choice"><b>03</b> Mountain road</span><span class="scene"></span></a>
+    </div>
+  </div>
+  <dialog id="viewer" aria-labelledby="viewer-title">
+    <div class="dialog-top"><strong id="viewer-title"></strong><button aria-label="Close" class="close">×</button></div>
+    <div class="dialog-content"></div>
+  </dialog>
+</body>
+</html>
